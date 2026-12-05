@@ -6,10 +6,10 @@ export function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-neutral-50 border-t border-neutral-200 dark:bg-slate-800 dark:border-neutral-700">
+    <footer id="site-footer" className="bg-neutral-50 border-t border-neutral-200 dark:bg-slate-800 dark:border-neutral-700">
       <Container>
         {/* 기존 컨테이너 제거하고 필수 정보와 링크만 남김 */}
-        <div className="py-12 flex flex-col items-center">
+        <div id="footer-inner" className="py-12 flex flex-col items-center">
           {/* 블로그 제목 및 저작권 정보 */}
           <h3 className="text-2xl font-bold tracking-tight text-center mb-6 text-gray-800 dark:text-white">
             <Link href="/" className="hover:underline">
@@ -45,8 +45,8 @@ export function Footer() {
           </div>
 
           {/* 저작권 및 면책 문구 */}
-          <div className="mt-8 text-xs text-center text-gray-400">
-            © {currentYear} {BLOG_NAME}. All rights reserved. <br />
+          <div id="footer-copyright" className="mt-8 text-xs text-center text-gray-400">
+            <p>© {currentYear} {BLOG_NAME}. All rights reserved.</p>
             <p className="mt-1">
               <span className="font-bold text-red-500 dark:text-red-400">면책 조항:</span> 본 사이트의 모든 정보는 투자
               권유가 아닙니다. 투자 책임은 본인에게 있습니다.

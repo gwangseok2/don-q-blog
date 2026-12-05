@@ -145,7 +145,7 @@ export default function RootLayout({
       </head>
       {/* ... */}
       <body className={cn(inter.className, "dark:bg-slate-900 dark:text-slate-400 overflow-x-hidden")} suppressHydrationWarning>
-        <div className="flex min-h-screen">
+        <div id="site-layout" className="flex min-h-screen">
           {/* 🚨 SidebarWrapper를 사용합니다. */}
           <SidebarWrapper />
 
