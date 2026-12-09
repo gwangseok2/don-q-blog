@@ -3,6 +3,7 @@ title: "[영등포 닭한마리] 생생정보통·맛있는녀석들 나온 '정
 excerpt: "블루리본 받고 생생정보통·맛있는녀석들에도 나온 영등포역 닭한마리 맛집 정솔닭한마리! 얼큰한 국물과 부추 소스, 떡·칼국수 사리, 날치알 볶음밥까지 솔직 방문후기🤍"
 coverImage: "/assets/blog/yeongdeungpo-review1/cover.webp"
 date: "2026-04-16"
+updated: "2026-12-09"
 ogImage:
   url: "/assets/blog/yeongdeungpo-review1/cover.jpg"
 author:
@@ -24,6 +25,7 @@ category: "food-review"
 ## 📍 위치 및 정보
 
 - <strong>주소:</strong> 서울 영등포구 영중로10길 12 1층
+- <strong>영업시간:</strong> 일~목 11:30 ~ 23:00, 금·토 11:30 ~ 24:00 (2026년 12월 기준, 방문 전 지도 앱에서 한 번 더 확인해 주세요)
 - <strong>주요 메뉴:</strong> 닭한마리(2인 - 31,000원), 한마리반(3인 - 46,000원)
 - <strong>한줄평:</strong> 국물이 맑은 듯하면서도 진하고, 깔끔하면서도 얼큰한 국물이 포인트👍
 
