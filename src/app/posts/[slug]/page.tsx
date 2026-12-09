@@ -155,7 +155,8 @@ export async function generateMetadata(props: Params): Promise<Metadata> {
   const url = `${baseUrl}/posts/${post.slug}`;
 
   return {
-    title,
+    // 맛집 글은 " | 돈큐의 투자 인사이트" 접미사가 주제와 안 맞고 검색 결과 제목을 길게 만들어서 빼고 글 제목만 씀
+    title: post.category === "food-review" ? { absolute: title } : title,
     description,
 
     // 캐노니컬

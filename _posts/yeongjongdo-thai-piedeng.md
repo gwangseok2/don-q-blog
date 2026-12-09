@@ -3,6 +3,7 @@ title: "[영종도] 이국적인 분위기가 가득한 태국 맛집 '파이뎅
 excerpt: "영종도 운서동에서 찾은 이국적인 초록 감성의 태국 음식점 파이뎅! 국물이 진한 직화 육식 쌀국수와 매콤 짭조름한 팟카파오무쌉 내돈내산 솔직 방문후기🤍"
 coverImage: "/assets/blog/yeongjongdo-thai-piedeng/cover.webp"
 date: "2026-04-28"
+updated: "2026-12-09"
 ogImage:
   url: "/assets/blog/yeongjongdo-thai-piedeng/cover.jpg"
 author:
@@ -25,6 +26,7 @@ category: "food-review"
 ## 📍 위치 및 정보
 
 - <strong>주소:</strong> 인천광역시 중구 운서로7번길 19 1층
+- <strong>영업시간:</strong> 매일 11:00 ~ 21:00 / 브레이크타임 15:00 ~ 17:00 (라스트오더 14:30, 20:30) (2026년 12월 기준, 방문 전 지도 앱에서 한 번 더 확인해 주세요)
 - <strong>주차:</strong> 매장 주변 골목이나 인근 공영주차장 이용 권장
 - <strong>주요 메뉴:</strong> 육식 쌀국수(하루 7그릇 한정 - 16,000원), 팟카파오무쌉(11,000원)
 - <strong>한줄평:</strong> 싱그러운 인테리어와 불맛 가득 진한 쌀국수가 일품인 인생 태국 음식점👍
