@@ -40,11 +40,10 @@ category: "food-review"
 ### 1. 푸짐한 한 판 & 기본 반찬
 
 ![미나리우리삼겹 오겹살 생고기](/assets/blog/minari-samgyeop-yeongdeungpo/raw-ogyeopsal.webp)
+![미나리우리삼겹 기본 반찬](/assets/blog/minari-samgyeop-yeongdeungpo/side-dishes.webp)
 
 짜잔!! 주문하면 요렇게 두툼한 오겹살이랑 새송이버섯, 표고버섯, 김치까지 한 판 가득 올라가 나와요~  
 고기 색깔부터 선홍빛으로 <strong>너무 신선해</strong> 보이죠?!
-
-![미나리우리삼겹 기본 반찬](/assets/blog/minari-samgyeop-yeongdeungpo/side-dishes.webp)
 
 기본 반찬으로는 파무침, 쌈채소, 미역, 무쌈, 쌈장이 깔리는데요~  
 고기랑 같이 먹기 좋은 구성이라 하나하나 다 손이 가더라구요!
@@ -52,12 +51,11 @@ category: "food-review"
 ### 2. 직원분들이 직접 구워주는 고깃집
 
 ![미나리우리삼겹 오겹살 굽는 중](/assets/blog/minari-samgyeop-yeongdeungpo/grilling.webp)
+![미나리우리삼겹 불판 위 미나리](/assets/blog/minari-samgyeop-yeongdeungpo/minari-on-grill.webp)
 
 여기는 <strong>직원분들이 계속 왔다갔다 하시면서 고기를 맛있게 구워주세요</strong>!  
 고기 굽느라 대화 끊길 걱정 없이 편하게 먹을 수 있어서 너무 좋았구요~  
 직원분들이 다들 <strong>친절하셔서</strong> 기분까지 굿굿!!👍
-
-![미나리우리삼겹 불판 위 미나리](/assets/blog/minari-samgyeop-yeongdeungpo/minari-on-grill.webp)
 
 고기가 어느 정도 익으면 그 위로 <strong>향긋한 미나리</strong>를 수북하게 올려 같이 구워주시는데요~  
 초록초록한 미나리가 불판 위에 산처럼 쌓인 비주얼이 진짜 장관이에요🌿
@@ -72,20 +70,18 @@ category: "food-review"
 고기도 너무 신선해서 잡내 하나 없이 고소하더라구요~
 
 ![미나리우리삼겹 고추간장절임과 오겹살](/assets/blog/minari-samgyeop-yeongdeungpo/bite-ganjang.webp)
+![미나리우리삼겹 고추간장절임](/assets/blog/minari-samgyeop-yeongdeungpo/gochu-ganjang.webp)
 
 그리고 여기서 꼭 드셔보셔야 할 꿀조합!!  
 청양고추가 송송 들어간 <strong>고추간장절임</strong>에 오겹살+미나리 구운 걸 같이 찍어 먹었을 때가  
 개인적으로 <strong>가장 맛있어서</strong> 정말 만족스러웠어요👏👏
 
-![미나리우리삼겹 고추간장절임](/assets/blog/minari-samgyeop-yeongdeungpo/gochu-ganjang.webp)
-
 ### 4. 역시 삼겹살엔 구운 김치!
 
 ![미나리우리삼겹 구운 김치](/assets/blog/minari-samgyeop-yeongdeungpo/grilled-kimchi.webp)
+![미나리우리삼겹 오겹살과 구운 김치 한 점](/assets/blog/minari-samgyeop-yeongdeungpo/bite-kimchi.webp)
 
 고기 기름에 지글지글 구워진 <strong>구운 김치</strong>도 빼놓을 수 없죠~
-
-![미나리우리삼겹 오겹살과 구운 김치 한 점](/assets/blog/minari-samgyeop-yeongdeungpo/bite-kimchi.webp)
 
 오겹살이랑 구운 김치를 같이 먹으니까 조합이 진짜 <strong>미쳤어요..!!!</strong> 넘 맛있음🤤  
 역시 삼겹살엔 구운 김치다 ㅎㅎㅎ
@@ -101,21 +97,19 @@ category: "food-review"
 ### 6. 현란한 솜씨로 뚝딱! 마무리 볶음밥
 
 ![미나리우리삼겹 볶음밥 시작](/assets/blog/minari-samgyeop-yeongdeungpo/fried-rice-start.webp)
+![미나리우리삼겹 볶음밥 만드는 중](/assets/blog/minari-samgyeop-yeongdeungpo/fried-rice-making.webp)
 
 고깃집에 왔으면 마무리는 볶음밥이죠!!  
 밥 위에 미나리, 김가루, 계란후라이까지 올라가고…
-
-![미나리우리삼겹 볶음밥 만드는 중](/assets/blog/minari-samgyeop-yeongdeungpo/fried-rice-making.webp)
 
 <strong>현란한 솜씨의 직원분</strong>이 슥슥 볶아서 뚝딱! 만들어 주신답니다 ㅎㅎㅎ  
 옆에서 보는 재미도 쏠쏠해요😆
 
 ![미나리우리삼겹 볶음밥 완성](/assets/blog/minari-samgyeop-yeongdeungpo/fried-rice-done.webp)
+![미나리우리삼겹 볶음밥 한 숟갈](/assets/blog/minari-samgyeop-yeongdeungpo/fried-rice-spoon.webp)
 
 완성된 볶음밥 비주얼 보이시나요?! <strong>완전 굿~</strong>  
 바닥에 살짝 눌어붙은 부분까지 긁어 먹으면 그게 또 별미예요!
-
-![미나리우리삼겹 볶음밥 한 숟갈](/assets/blog/minari-samgyeop-yeongdeungpo/fried-rice-spoon.webp)
 
 ---
 

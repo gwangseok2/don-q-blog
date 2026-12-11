@@ -68,12 +68,11 @@ category: "food-review"
 ### 3. 청양고추 듬뿍! 새콤달콤 유린기
 
 ![다홍 난곡2호점 유린기](/assets/blog/dahong-nangok/yuringi.webp)
+![다홍 난곡2호점 유린기 한 점](/assets/blog/dahong-nangok/yuringi-bite.webp)
 
 두 번째 시그니처 <strong>유린기</strong>도 빼놓을 수 없죠~  
 바삭하게 튀긴 닭고기 위에 초록 청양고추, 빨간 고추, 대파를 <strong>아낌없이 듬뿍</strong> 올려주시고  
 아래에는 양상추가 깔려 있어서 소스에 촉촉하게 적셔 먹을 수 있어요!
-
-![다홍 난곡2호점 유린기 한 점](/assets/blog/dahong-nangok/yuringi-bite.webp)
 
 한 점 집어 들면 튀김옷 사이사이에 다진 마늘이랑 소스가 콕콕 박혀 있는 게 보이시죠?!  
 사실... 여긴 <strong>유린기 맛집</strong>이 아니었을까 싶어요!!  
@@ -90,12 +89,11 @@ category: "food-review"
 ### 4. 아이들도 좋아할 유니짜장
 
 ![다홍 난곡2호점 유니짜장](/assets/blog/dahong-nangok/jjajang.webp)
+![다홍 난곡2호점 유니짜장과 유린기](/assets/blog/dahong-nangok/jjajang-yuringi.webp)
 
 중국집에 왔으면 짜장면도 빠질 수 없잖아요~  
 원래 간짜장을 먹으려다가 이번엔 <strong>유니짜장</strong>으로 골라봤어요!  
 윤기 좌르르 흐르는 짜장 소스가 듬뿍 올라가 있죠?
-
-![다홍 난곡2호점 유니짜장과 유린기](/assets/blog/dahong-nangok/jjajang-yuringi.webp)
 
 쓱쓱 비벼서 유린기 한 점 올려 먹으면 단짠 조합 완성!  
 짜장면도 면발이 당연히 <strong>탱글쫄깃</strong>해서 더욱 맛있었구요 ㅎㅎㅎ  
