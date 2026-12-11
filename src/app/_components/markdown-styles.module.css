@@ -81,7 +81,7 @@
 }
 /* =======================================================
    본문 이미지 (PC)
-   - 한 장짜리 사진: 세로 사진이 화면보다 커지지 않게 높이를 제한하고 가운데 정렬
+   - 한 장짜리 사진: 가로로 꽉 차게, 세로 사진은 높이 640px까지만 보이게 위아래를 잘라 표시
    - .img-grid: 연달아 놓인 사진을 한 줄에 2장씩 (markdownToHtml.ts에서 묶음)
    - 모바일(768px 미만)은 기존처럼 한 장씩 꽉 차게
    ======================================================= */
@@ -100,11 +100,13 @@
 }
 
 @media (min-width: 768px) {
+  /* 한 장짜리 사진은 가로로 꽉 차게. 세로 사진은 높이 640px까지만 보이고 위아래를 가운데 기준으로 자름 */
   .markdown p > img {
     display: block;
-    width: auto;
+    width: 100%;
+    height: auto;
     max-height: 640px;
-    margin: 0 auto;
+    object-fit: cover;
   }
 
   .markdown :global(.img-grid) {
@@ -118,10 +120,10 @@
     margin-top: 0;
   }
 
-  /* 홀수 장이면 마지막 사진은 가운데에 같은 크기로 */
+  /* 홀수 장이면 마지막 사진은 한 장짜리처럼 가로로 꽉 차게 */
   .markdown :global(.img-grid) img:last-child:nth-child(odd) {
     grid-column: 1 / -1;
-    justify-self: center;
-    width: calc(50% - 0.25rem);
+    max-height: 640px;
+    object-fit: cover;
   }
 }
