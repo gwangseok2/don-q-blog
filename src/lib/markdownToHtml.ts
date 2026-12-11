@@ -25,5 +25,18 @@ export default async function markdownToHtml(markdown: string) {
     return `<h${level} id="${id}">${content}</h${level}>`;
   });
 
+  // 🖼️ 사진 2장씩 나란히 보기 (PC)
+  // 본문에서 이미지가 연달아 나오면 하나의 .img-grid로 묶는다. 스타일은 markdown-styles.module.css.
+  // - 한 문단에 이미지 2장 이상: 이미지 줄을 빈 줄 없이 붙여 쓴 경우
+  // - 이미지만 있는 문단이 2개 이상 연속: 이미지 줄 사이에 빈 줄만 있는 경우
+  // 사이에 글이 한 줄이라도 있으면 묶지 않는다(사진 한 장씩 기존처럼 표시).
+  htmlString = htmlString.replace(
+    /(?:<p>\s*(?:<img[^>]*>\s*)+<\/p>\s*){2,}|<p>\s*<img[^>]*>(?:\s*<img[^>]*>)+\s*<\/p>/g,
+    (block) => {
+      const imgs = block.match(/<img[^>]*>/g) ?? [];
+      return `<div class="img-grid">${imgs.join("")}</div>\n`;
+    }
+  );
+
   return htmlString;
 }
