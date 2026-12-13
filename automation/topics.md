@@ -15,3 +15,4 @@
 
 ## 대기열
 
+- [x] 브로드컴(AVGO) FY2026 4분기 실적 리뷰 | stock-analysis | 대기열 비어 있어 자동 선정(12/9 실적 발표) → broadcom-avgo-q4-fy2026-earnings-review (2026-12-14)
