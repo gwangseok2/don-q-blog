@@ -3,7 +3,7 @@ title: "1세대 1주택 비과세 조건 (2025년 기준): 조정지역 vs 비�
 excerpt: "2025년 10월 정부 규제지역 확대 이후, 1주택 비과세 요건이 조정대상지역 여부에 따라 어떻게 달라지는지 2년 거주 요건을 중심으로 정리합니다."
 coverImage: "/assets/blog/one-house-tax-exemption-2025/cover.webp"
 date: "2025-12-11"
-updated: "2026-12-18"
+updated: "2026-12-19"
 ogImage:
   url: "/assets/blog/one-house-tax-exemption-2025/cover.jpg"
 author:
@@ -48,6 +48,9 @@ category: "home-tip"
 ### 지방
 
 - 지방 광역시 및 기타 지역은 <strong>전부 비조정지역</strong>
+
+> 📌 <strong>2026년 12월 18일 발표</strong>  
+> 국토교통부가 수도권 규제지역(투기과열지구·조정대상지역)을 <strong>그대로 유지</strong>하기로 했습니다. 서울 전역과 위 2025년 10월 지정 12곳의 토지거래허가구역도 <strong>2027년 6월 30일까지</strong> 6개월 연장됐습니다.
 
 핵심은 다음과 같습니다. 서울 전체와 경기 주요 지역 일부가 규제지역이며, 지방은 모두 비조정지역입니다. 규제지역은 수시로 바뀌니, 계약 전에는 국토교통부 최신 공고를 한 번 더 확인하세요.
 
