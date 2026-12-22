@@ -60,27 +60,29 @@ category: "food-review"
 여기는 <strong>깍두기, 동치미, 마늘쫑을 직접 만드신다</strong>고 해요!  
 풋고추, 생무, 양념장까지 기본으로 깔아주시는데, 시원~한 동치미 국물 한 숟갈 떠먹으니 입맛이 확 돌더라구요😋
 
-![보라매 궁중삼계탕 작은 술병](/assets/blog/boramae-gungjung-samgyetang/liquor-bottle.webp)
-![보라매 궁중삼계탕 한 잔 건배](/assets/blog/boramae-gungjung-samgyetang/cheers.webp)
+![보라매 궁중삼계탕 서비스 인삼주](/assets/blog/boramae-gungjung-samgyetang/liquor-bottle.webp)
+![보라매 궁중삼계탕 인삼주 건배](/assets/blog/boramae-gungjung-samgyetang/cheers.webp)
 
-자리에는 이렇게 하얀 도자기 술병이랑 작은 잔도 함께 나와서,  
-삼계탕 나오기 전에 짠~ 하고 한 잔 해봤답니다🥂  
-✍️[셍이 확인: 술 종류(인삼주 등)와 서비스 여부]
+그리고 하얀 도자기 술병에 담긴 <strong>인삼주를 서비스</strong>로 주셨어요!!  
+삼계탕 나오기 전에 작은 잔에 따라서 짠~ 하고 한 잔 하니  
+속부터 뜨끈해지는 게 보양식 먹으러 온 기분이 제대로 나더라구요🥂
 
 ### 3. 뜨끈~하고 녹진~한 삼계탕
 
 ![보라매 궁중삼계탕 삼계탕](/assets/blog/boramae-gungjung-samgyetang/samgyetang.webp)
 
-짜잔!! 드디어 대망의 <strong>삼계탕</strong> 등장이예요!!  
+짜잔!! 드디어 대망의 <strong>한방삼계탕</strong> 등장이예요!!  
 뚝배기 안에서 보글보글 끓는 뽀얀 국물 위에 송송 썬 파가 듬뿍 올라가 있는 비주얼 보이시나요?!  
-✍️[셍이 소감: 주문한 메뉴(한방/녹각/옻/전복)와 국물 맛]
+저는 기본 메뉴인 <strong>한방삼계탕(19,000원)</strong>으로 주문했는데요~  
+국물을 한 입 떠먹으면 <strong>뜨끈~하고</strong> 진한 맛에 은은한 한방 향까지 더해져서  
+추위에 꽁꽁 얼었던 몸이 사르르 녹는 느낌이었어요❤
 
 ![보라매 궁중삼계탕 찹쌀 국물 한 숟갈](/assets/blog/boramae-gungjung-samgyetang/porridge-spoon.webp)
 ![보라매 궁중삼계탕 닭고기 한 숟갈](/assets/blog/boramae-gungjung-samgyetang/chicken-spoon.webp)
 
 닭 안에 든 찹쌀이 국물에 풀어지면서 죽처럼 <strong>녹진~</strong>해지는데요~  
-숟가락으로 찹쌀이랑 닭고기를 같이 크게 떠서 후후 불어 먹으면, 추위로 꽁꽁 얼었던 몸이 사르르 녹는 느낌이에요🤤  
-✍️[셍이 소감: 찹쌀·닭고기 식감]
+숟가락으로 찹쌀이랑 닭고기를 같이 크게 떠서 후후 불어 먹으면 든든함이 두 배!  
+닭고기도 부드럽게 푹 익어서 숟가락으로도 쉽게 떠지더라구요🤤
 
 ![보라매 궁중삼계탕 닭다리](/assets/blog/boramae-gungjung-samgyetang/chicken-leg.webp)
 
@@ -104,8 +106,8 @@ category: "food-review"
 ### 💡 총평
 
 - <strong>분위기:</strong> 궁중 느낌 나는 넓은 매장이라 가족 외식이나 모임으로도 편하게 오기 좋아요~  
-- <strong>맛:</strong> ✍️[셍이 소감: 한 줄 총평]  
-- <strong>재방문 의사:</strong> ✍️[셍이 소감]  
+- <strong>맛:</strong> 뜨끈~하고 녹진~한 한방삼계탕 국물에 직접 담근 깍두기·동치미까지, 추운 날 딱 생각나는 맛이에요!  
+- <strong>재방문 의사:</strong> 완전 있음!! 날 추워지면 또 생각날 것 같아요😊  
 
 추운 겨울, 뜨끈~하고 녹진~한 국물 한 그릇이 생각나신다면  
 <strong>보라매 궁중삼계탕</strong>에 꼬옥 한 번 들러 보시길 추천해 드려요🤎
