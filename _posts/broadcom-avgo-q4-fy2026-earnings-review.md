@@ -2,7 +2,7 @@
 title: "[실적 리뷰] 브로드컴(AVGO) 4분기 매출 354억 달러｜AI 반도체 223억 달러(+245%)"
 excerpt: "브로드컴 FY2026 4분기 매출은 354억 달러로 1년 새 97% 늘었고, AI 반도체 매출은 223억 달러(+245%)를 기록했습니다. 1분기 가이던스 387억 달러·AI 260억 달러, 부문별 매출, 배당 0.72달러(기준일 12월 21일)까지 공식 발표 숫자로 정리했습니다."
 coverImage: "/assets/blog/broadcom-avgo-q4-fy2026-earnings-review/cover.webp"
-date: "2026-12-24"
+date: "2026-12-26"
 ogImage:
   url: "/assets/blog/broadcom-avgo-q4-fy2026-earnings-review/cover.jpg"
 author:
